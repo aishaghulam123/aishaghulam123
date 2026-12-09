@@ -1,5 +1,5 @@
 <!-- Animated Blue Wave Header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:0EA5E9&height=180&section=header&text=Hello%20World!%20I'm%20aishaghulam123&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=MERN%20Stack%20Developer&descAlignY=58&descSize=16" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:0EA5E9&height=180&section=header&text=Hello%!%20I'm%20aisha%20ghulam&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=MERN%20Stack%20Developer&descAlignY=58&descSize=16" />
 
 <!-- Animated Blue Typing Text -->
 <p align="center">
@@ -8,10 +8,6 @@
   </a>
 </p>
 
-<!-- Profile Views Counter (Blue) -->
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=2563EB&style=flat-square" alt="Profile Views" />
-</p>
 
 ---
 
@@ -96,15 +92,6 @@
 
 ---
 
-<h2 align="center">Featured Projects</h2>
-
-| Project | Description | Tech Stack | Live / Code |
-| :--- | :--- | :--- | :--- |
-| **Project Name 1** | Full-stack e-commerce or dashboard app with JWT auth & CRUD APIs | `React` `Node.js` `MongoDB` `Express` | [Live Demo](#) • [Repo](#) |
-| **Project Name 2** | Responsive web app with interactive animations and custom UI | `React` `CSS3` `GSAP` `Vite` | [Live Demo](#) • [Repo](#) |
-| **Project Name 3** | Real-time task manager or booking system with REST API | `MERN Stack` `Redux` `Vercel` | [Live Demo](#) • [Repo](#) |
-
----
 
 <!-- Animated Blue Footer Wave -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,50:1D4ED8,100:0F172A&height=120&section=footer" />>
